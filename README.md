@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👨‍💻 About Me<br><br>I'm a B.Tech Computer Science student passionate about **Software Development, Full Stack Development, and Data Structures & Algorithms**.<br><br>I enjoy building real-world web applications using **React.js, Node.js, Express.js, and MongoDB** and continuously improving my problem-solving skills with **C++ and DSA**.<br><br>Currently, I'm focused on strengthening my **backend development, Next.js, TypeScript, and system design** skills while building projects and preparing for software development internships.<br><br>I believe in learning by building, writing clean code, and continuously improving one step at a time.<br>
+## <br><br>I'm a B.Tech Computer Science student passionate about **Software Development, Full Stack Development, and Data Structures & Algorithms**.<br><br>I enjoy building real-world web applications using **React.js, Node.js, Express.js, and MongoDB** and continuously improving my problem-solving skills with **C++ and DSA**.<br><br>Currently, I'm focused on strengthening my **backend development, Next.js, TypeScript, and system design** skills while building projects and preparing for software development internships.<br><br>I believe in learning by building, writing clean code, and continuously improving one step at a time.<br>
 
 
 ## 🌐 Socials:
